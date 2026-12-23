@@ -67,7 +67,7 @@
 
 - [`get_sefire()`](https://noahweidig.github.io/fireR/reference/get_sefire.md)
   now inspects the
-  [`curl::multi_download()`](https://jeroen.r-universe.dev/curl/reference/multi_download.html)
+  [`curl::multi_download()`](https://rdrr.io/pkg/curl/man/multi_download.html)
   return value and emits a warning for any failed year downloads instead
   of printing “Downloads complete.” unconditionally
   ([\#111](https://github.com/noahweidig/fireR/issues/111)).
